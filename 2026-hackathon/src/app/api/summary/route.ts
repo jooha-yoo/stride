@@ -43,7 +43,7 @@ ${log.starStory ? `STAR Story Detected: Situation - ${log.starStory.situation} |
       messages: [
         {
           role: "user",
-          content: weeklyPrompt(formattedLogs),
+          content: weeklyPrompt(logs),
         },
       ],
     });

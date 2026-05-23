@@ -7,6 +7,7 @@ import FolderSidebar from "@/components/FolderSidebar";
 import LogList from "@/components/LogList";
 import MicRecorder from "@/components/MicRecorder";
 import { FolderDef, LogItem, useLogs } from "@/context/LogsContext";
+import Link from "next/link";
 
 const colorOptions = [
   "linear-gradient(135deg,#f5d5b8,#edc49a)",
